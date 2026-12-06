@@ -45,7 +45,7 @@ a:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; border
 .topbar nav { display: flex; gap: 24px; margin-left: auto; }
 .topbar nav a { color: var(--text); text-decoration: none; font-weight: 600; font-size: 15px; }
 .topbar nav a:hover { color: var(--primary); }
-.pill { background: var(--primary); color: #fff; font-weight: 600; font-size: 14px; padding: 8px 16px; border-radius: 999px; }
+.pill { white-space: nowrap; background: var(--primary); color: #fff; font-weight: 600; font-size: 14px; padding: 8px 16px; border-radius: 999px; }
 
 /* Phone frame: web only (brand book, Website) */
 .phone { width: 270px; border: 10px solid var(--text); border-radius: 36px; overflow: hidden; background: var(--card); box-shadow: var(--shadow-hero); }
@@ -135,7 +135,9 @@ footer { background: var(--background); }
   .fan .phone { width: 150px; }
   .fan .phone:nth-child(2) { width: 165px; }
   .privacy-inner { flex-direction: column; }
-  .footer-inner { flex-wrap: wrap; }
+  .footer-inner { flex-direction: column; gap: 14px; padding: 32px 20px; text-align: center; }
+  .footer-inner nav { flex-direction: column; gap: 10px; align-items: center; }
+  .footer-inner p { margin: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

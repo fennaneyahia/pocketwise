@@ -109,6 +109,7 @@ a:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; border
 footer { background: var(--background); }
 .footer-inner { display: flex; align-items: center; gap: 20px; padding: 24px 20px; font-size: 15px; }
 .footer-inner img { border-radius: 8px; }
+.footer-inner nav { display: flex; gap: 20px; flex-wrap: wrap; }
 .footer-inner p { margin: 0 0 0 auto; }
 
 @media (max-width: 900px) {

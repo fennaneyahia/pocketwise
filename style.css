@@ -107,10 +107,17 @@ a:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; border
 .closing p { font-size: 18px; margin: 0; }
 
 footer { background: var(--background); }
-.footer-inner { display: flex; align-items: center; gap: 20px; padding: 24px 20px; font-size: 15px; }
-.footer-inner img { border-radius: 8px; }
-.footer-inner nav { display: flex; gap: 20px; flex-wrap: wrap; }
-.footer-inner p { margin: 0 0 0 auto; }
+footer { font-size: 15px; padding: 48px 0 28px; }
+.footer-top { display: flex; justify-content: space-between; gap: 40px; padding-bottom: 32px; border-bottom: 1px solid var(--border); }
+.footer-brand p { margin: 8px 0 0; max-width: 260px; }
+.footer-cols { display: grid; grid-template-columns: repeat(3, auto); gap: 56px; }
+.footer-cols h3 { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; margin: 4px 0 12px; }
+.footer-cols a { display: block; color: var(--text); text-decoration: none; margin-bottom: 8px; }
+.footer-cols a:hover { color: var(--primary); }
+.footer-bottom { display: flex; flex-direction: column; align-items: center; gap: 12px; padding-top: 24px; }
+.footer-bottom p { margin: 0; }
+.social { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--mint); }
+.social svg { width: 20px; height: 20px; fill: none; stroke: var(--primary); stroke-width: 1.8; }
 
 @media (max-width: 900px) {
   .tools { grid-template-columns: repeat(2, 1fr); }
@@ -135,9 +142,10 @@ footer { background: var(--background); }
   .fan .phone { width: 150px; }
   .fan .phone:nth-child(2) { width: 165px; }
   .privacy-inner { flex-direction: column; }
-  .footer-inner { flex-direction: column; gap: 14px; padding: 32px 20px; text-align: center; }
-  .footer-inner nav { flex-direction: column; gap: 10px; align-items: center; }
-  .footer-inner p { margin: 0; }
+  .footer-top { flex-direction: column; align-items: center; text-align: center; gap: 28px; }
+  .footer-brand .brand { justify-content: center; }
+  .footer-cols { gap: 12px; width: 100%; grid-template-columns: repeat(3, 1fr); }
+  .footer-cols a { white-space: nowrap; font-size: 14px; }
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

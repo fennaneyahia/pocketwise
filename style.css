@@ -45,7 +45,8 @@ a:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; border
 .topbar nav { display: flex; gap: 24px; margin-left: auto; }
 .topbar nav a { color: var(--text); text-decoration: none; font-weight: 600; font-size: 15px; }
 .topbar nav a:hover { color: var(--primary); }
-.pill { white-space: nowrap; background: var(--primary); color: #fff; font-weight: 600; font-size: 14px; padding: 8px 16px; border-radius: 999px; }
+.pill { white-space: nowrap; background: var(--primary); color: #fff; font-weight: 600; font-size: 14px; padding: 8px 16px; border-radius: 999px; text-decoration: none; }
+.pill:hover { background: var(--primary-dark); }
 
 /* Phone frame: web only (brand book, Website) */
 .phone { width: 270px; border: 10px solid var(--text); border-radius: 36px; overflow: hidden; background: var(--card); box-shadow: var(--shadow-hero); }
@@ -58,8 +59,10 @@ a:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; border
 .hero h1 { font-size: 60px; font-weight: 800; letter-spacing: -0.02em; }
 .tagline { font-size: 21px; }
 .promise { font-weight: 700; color: var(--primary-dark); }
-.status { display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; padding: 8px 16px; border-radius: 999px; background: var(--mint); font-size: 15px; font-weight: 600; }
-.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--primary-bright); }
+.cta { display: inline-block; margin-top: 8px; padding: 14px 26px; border-radius: 999px; background: var(--primary); color: #fff; font-weight: 700; text-decoration: none; }
+.cta:hover { background: var(--primary-dark); }
+.closing .cta { margin-top: 12px; background: #fff; color: var(--primary-dark); }
+.closing .cta:hover { background: var(--mint); }
 .hero-phone { position: relative; justify-self: center; }
 .hero-phone .phone { transform: rotate(4deg); }
 .hills { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 220px; }
@@ -116,6 +119,7 @@ footer { font-size: 15px; padding: 48px 0 28px; }
 .footer-cols a:hover { color: var(--primary); }
 .footer-bottom { display: flex; flex-direction: column; align-items: center; gap: 12px; padding-top: 24px; }
 .footer-bottom p { margin: 0; }
+.footer-bottom .lang { color: var(--text); }
 .social { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--mint); }
 .social svg { width: 20px; height: 20px; fill: none; stroke: var(--primary); stroke-width: 1.8; }
 

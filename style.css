@@ -73,7 +73,7 @@ a:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; border
 
 /* Bands */
 .band { background: var(--mint); padding: 72px 0; text-align: center; }
-.tools { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; text-align: left; }
+.tools { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; text-align: left; }
 .tools li { background: var(--card); border-radius: var(--radius-card); box-shadow: var(--shadow-card); padding: 24px; }
 .tools p { font-size: 15px; margin: 0; }
 .tile { display: inline-grid; place-items: center; width: 52px; height: 52px; border-radius: var(--radius-tile); background: var(--mint); margin-bottom: 14px; }

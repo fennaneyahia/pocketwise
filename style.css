@@ -42,7 +42,7 @@ a:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; border
 .topbar-inner { display: flex; align-items: center; gap: 28px; height: 64px; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; color: var(--text); text-decoration: none; }
 .brand img { border-radius: 8px; }
-.topbar nav { display: flex; gap: 24px; margin-left: auto; }
+.topbar nav { display: flex; gap: 24px; margin-inline-start: auto; }
 .topbar nav a { color: var(--text); text-decoration: none; font-weight: 600; font-size: 15px; }
 .topbar nav a:hover { color: var(--primary); }
 .pill { white-space: nowrap; background: var(--primary); color: #fff; font-weight: 600; font-size: 14px; padding: 8px 16px; border-radius: 999px; text-decoration: none; }
@@ -73,7 +73,7 @@ a:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; border
 
 /* Bands */
 .band { background: var(--mint); padding: 72px 0; text-align: center; }
-.tools { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; text-align: left; }
+.tools { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; text-align: start; }
 .tools li { background: var(--card); border-radius: var(--radius-card); box-shadow: var(--shadow-card); padding: 24px; }
 .tools p { font-size: 15px; margin: 0; }
 .tile { display: inline-grid; place-items: center; width: 52px; height: 52px; border-radius: var(--radius-tile); background: var(--mint); margin-bottom: 14px; }
@@ -131,7 +131,7 @@ footer { font-size: 15px; padding: 48px 0 28px; }
 
 @media (max-width: 680px) {
   .topbar nav { display: none; }
-  .pill { margin-left: auto; }
+  .pill { margin-inline-start: auto; }
   .hero { padding: 40px 0 120px; text-align: center; }
   .hero-inner { grid-template-columns: 1fr; }
   .hero h1 { font-size: 42px; }
@@ -153,3 +153,9 @@ footer { font-size: 15px; padding: 48px 0 28px; }
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Arabic (right to left): the hand-written note sits on the other side of the phone. */
+[dir="rtl"] .note-hero { left: auto; right: -150px; align-items: flex-start; transform: rotate(6deg); }
+[dir="rtl"] .note-hero svg { transform: scaleX(-1); }
+[dir="rtl"] .note { font-family: var(--sans); font-size: 22px; }
+@media (max-width: 900px) { [dir="rtl"] .note-hero { align-items: center; transform: rotate(4deg); } }

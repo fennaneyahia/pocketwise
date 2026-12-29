@@ -21,22 +21,40 @@
 <body>
 <main>
   <h1>Politique de confidentialité de Pocketwise</h1>
-  <p class="muted">Dernière mise à jour : 28 décembre 2026 · <a href="../privacy.html" lang="en" hreflang="en">English</a> · <a href="../ar/privacy.html" lang="ar" hreflang="ar">العربية</a></p>
+  <p class="muted">Dernière mise à jour : 29 décembre 2026 · <a href="../privacy.html" lang="en" hreflang="en">English</a> · <a href="../ar/privacy.html" lang="ar" hreflang="ar">العربية</a></p>
 
   <div class="card">
-    <p><strong>En bref :</strong> Pocketwise ne collecte, ne transmet et ne partage aucune de vos données.
-    Tout ce que vous saisissez reste sur votre appareil.</p>
+    <p><strong>En bref :</strong> Vos comptes et vos opérations restent sur votre appareil. Seulement si vous choisissez
+    de lire vos tickets en ligne, la photo du ticket est envoyée pour être lue, et une publicité peut s’afficher.</p>
   </div>
 
   <h2>Ce que l’application enregistre</h2>
   <p>Pocketwise est une application privée de suivi de finances personnelles. Les comptes,
   opérations, catégories, prêts, personnes et articles que vous saisissez sont enregistrés dans une base de
-  données locale sur votre téléphone. Ces données ne sont jamais envoyées, ni à nous ni à personne d’autre.</p>
+  données locale sur votre téléphone. Ces données ne sont jamais envoyées, ni à nous ni à personne d’autre,
+  sauf la photo d’un ticket que vous choisissez de lire en ligne (voir plus bas).</p>
 
   <h2>Ce que nous collectons</h2>
-  <p>Rien. Pocketwise n’a ni comptes utilisateurs, ni serveurs, ni outils d’analyse, ni publicité, ni outils de
-  pistage tiers. L’application ne demande pas l’accès à vos contacts, à votre position, à votre appareil photo,
+  <p>Rien, sauf si vous activez la lecture des tickets en ligne. Pocketwise n’a ni comptes utilisateurs, ni outils
+  d’analyse. L’application ne demande pas l’accès à vos contacts, à votre position, à votre appareil photo,
   à votre micro ou à vos fichiers.</p>
+
+  <h2>Lecture des tickets en ligne</h2>
+  <p>Elle est désactivée tant que vous n’avez pas accepté. Avant l’envoi, l’application retire de la photo les
+  informations cachées, comme le lieu, le modèle du téléphone et la date. La photo est chiffrée pendant l’envoi. La photo du ticket passe alors par notre serveur, hébergé
+  chez Cloudflare, puis va à Anthropic (Claude AI), qui la lit. Notre serveur ne garde ni la photo ni le résultat.
+  Anthropic peut les garder jusqu’à 30 jours, ou plus dans de rares cas comme un usage abusif
+  (<a href="https://www.anthropic.com/legal/privacy">sa politique de confidentialité</a>). Cachez les noms, les numéros de carte et de fidélité avant de
+  prendre la photo.</p>
+  <p>Pour limiter le nombre de lectures, notre serveur garde un numéro brouillé de votre téléphone, avec le nombre de
+  lectures faites et de publicités vues. Il ne nous dit pas qui vous êtes. Il reste après la désinstallation, car les
+  lectures gratuites sont offertes une seule fois par téléphone, et il est effacé après 12 mois sans lecture. Votre adresse internet est aussi comptée, puis effacée
+  sous 24 heures environ.</p>
+  <p>Après les lectures gratuites, vous pouvez regarder une publicité pour en obtenir une autre. Les publicités viennent
+  de Google AdMob, qui peut utiliser votre identifiant publicitaire, votre adresse internet et des informations sur votre
+  téléphone et les publicités vues (<a href="https://policies.google.com/privacy?hl=fr">règles de confidentialité de Google</a>). Google indique aussi à
+  notre serveur que la publicité a été vue, avec un code aléatoire au lieu du numéro de votre téléphone. Là où la loi l’exige, votre accord est demandé avant. Vous pouvez
+  réinitialiser ou supprimer votre identifiant publicitaire dans les réglages Android.</p>
 
   <h2>Verrouillage de l’app</h2>
   <p>Si vous activez le verrouillage, votre téléphone vérifie votre empreinte, votre visage, votre code ou votre
@@ -50,7 +68,8 @@
   montant restant et l’échéance. Rien n’est envoyé tant que vous n’appuyez pas sur Envoyer dans WhatsApp.</p>
 
   <h2>Partage</h2>
-  <p>Comme nous ne recevons jamais vos données, nous ne pouvons ni les vendre, ni les louer, ni les partager.</p>
+  <p>Nous ne vendons et ne louons jamais vos données. Les photos de tickets ne vont qu’aux services cités plus haut, pour
+  être lues. Ce que vous saisissez dans l’application ne nous parvient jamais.</p>
 
   <h2>Noter l’application</h2>
   <p>L’application peut vous demander une fois de la noter, dans une fenêtre affichée par Google Play. C’est
@@ -60,12 +79,20 @@
 
   <h2>Supprimer vos données</h2>
   <p>Vous gardez le contrôle de vos données à tout moment. Supprimez des éléments dans l’application, effacez
-  les données de l’application dans les réglages Android, ou désinstallez l’application pour tout supprimer
-  définitivement. La désinstallation est irréversible, car il n’existe aucune copie dans le cloud.</p>
+  les données de l’application dans les réglages Android, ou désinstallez l’application pour supprimer
+  définitivement tout ce qui est enregistré sur votre téléphone. La désinstallation est irréversible, car il n’existe aucune copie dans le cloud.
+  Si vous lisez des tickets en ligne, notre serveur garde le numéro brouillé de votre téléphone et ses compteurs
+  pendant 12 mois après la dernière lecture.</p>
+
+  <h2>Vos droits</h2>
+  <p>Pocketwise est réalisé par Yahia FENNANE, Maroc. Vous pouvez demander à consulter, corriger ou supprimer les données
+  qui vous concernent, ou vous opposer à leur utilisation, à l’adresse <a href="mailto:contact@knotworkstudio.app">contact@knotworkstudio.app</a>.
+  Notre serveur n’a que le numéro brouillé de votre téléphone, un nombre de lectures et un nombre de publicités, sans
+  votre nom : nous ne pourrons donc peut-être pas les retrouver à partir d’un e-mail. Ils sont effacés après 12 mois sans
+  lecture. Les photos de tickets sont envoyées hors du Maroc, notamment aux États-Unis, seulement avec votre accord.</p>
 
   <h2>Enfants</h2>
-  <p>Pocketwise est destiné aux adultes et ne collecte sciemment aucune information sur quiconque, y compris
-  les enfants.</p>
+  <p>Pocketwise est destiné aux adultes et ne collecte sciemment aucune information sur les enfants.</p>
 
   <h2>Modifications</h2>
   <p>Si cette politique change, la nouvelle version sera publiée sur cette page avec une nouvelle date.</p>
